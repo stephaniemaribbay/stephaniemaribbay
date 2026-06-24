@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**stephaniemaribbay/stephaniemaribbay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Stephanie a Computer Engineer who loves to bring ideas to life through code, microcontrollers and a little bit of magic.  
 
-Here are some ideas to get you started:
+When I’m not buried in embedded systems or computer vision, I’m usually working on responsive web projects or hunting for bugs.✨ ☕💻 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Always learning, always creating and waku waku for what comes next! 🥜✨
+
+
+Fun Facts:
+ ~ I love Matcha 🍵
+ ~ Fond of Spy X Family and Demon Slayer
+ ~ Hobbies: Workout, running and Yoga Pilates
+ ~ I love learning new things and adventure! ✨
